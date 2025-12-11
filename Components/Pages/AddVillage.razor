@@ -1,0 +1,77 @@
+@page "/villages/add"
+@using BlazorHttpClientServices.Data
+@using BlazorHttpClientServices.Dto
+@using BlazorHttpClientServices.Models
+@using BlazorHttpClientServices.Services
+@rendermode InteractiveServer
+
+<PageTitle>Add Village</PageTitle>
+<h3>Add New Village</h3>
+
+@if (loading)
+{
+    <p>Memuat data...</p>
+}
+else
+{
+    <EditForm Model="model" OnValidSubmit="Save">
+        <DataAnnotationsValidator />
+
+        <div class="mb-3">
+            <label class="form-label">ID Village</label>
+            <InputText class="form-control" @bind-Value="model.Id" />
+            <ValidationMessage For="@(() => model.Id)" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Nama Village</label>
+            <InputText class="form-control" @bind-Value="model.Name" />
+            <ValidationMessage For="@(() => model.Name)" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Pilih District</label>
+            <select class="form-select" @bind="model.DistrictId">
+                <option value="">-- pilih district --</option>
+                @foreach (var d in districts)
+                {
+                    <option value="@d.DistrictId">@d.DisplayName</option>
+                }
+            </select>
+            <ValidationMessage For="@(() => model.DistrictId)" />
+        </div>
+
+        <button class="btn btn-primary">Simpan</button>
+        <button type="button" class="btn btn-secondary ms-2" @onclick="Cancel">Batal</button>
+    </EditForm>
+}
+
+@code {
+    [Inject] VillageService VillageService { get; set; } = null!;
+    [Inject] AppDbContext Db { get; set; } = null!;
+    [Inject] NavigationManager Nav { get; set; } = null!;
+
+    private Village model = new();
+    private List<ResDistrictLookupDto> districts = new();
+    private bool loading = true;
+
+    protected override async Task OnInitializedAsync()
+    {
+        loading = true;
+        districts = await VillageService.GetDistrictLookupAsync();
+        loading = false;
+    }
+
+    private async Task Save()
+    {
+        Db.Villages.Add(model);
+        await Db.SaveChangesAsync();
+
+        Nav.NavigateTo("/villages");
+    }
+
+    private void Cancel()
+    {
+        Nav.NavigateTo("/villages");
+    }
+}

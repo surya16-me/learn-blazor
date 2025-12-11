@@ -1,69 +1,89 @@
 is_global = true
 build_property.TargetFramework = net9.0
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
 build_property.TargetPlatformMinVersion = 
 build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
 build_property.ProjectTypeGuids = 
 build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
 build_property.PlatformNeutralAssembly = 
 build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = MyBlazorApp
 build_property.RootNamespace = MyBlazorApp
-build_property.ProjectDir = D:\BLAZOR_ACC\MyBlazorApp\MyBlazorApp\
+build_property.ProjectDir = D:\All Project\Training .NET\BlazorHttpClientServices\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 9.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = D:\BLAZOR_ACC\MyBlazorApp\MyBlazorApp
+build_property.MSBuildProjectDirectory = D:\All Project\Training .NET\BlazorHttpClientServices
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 9.0
 build_property.EnableCodeStyleSeverity = 
 
-[D:/BLAZOR_ACC/MyBlazorApp/MyBlazorApp/Components/App.razor]
+[D:/All Project/Training .NET/BlazorHttpClientServices/Components/App.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBcHAucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/BLAZOR_ACC/MyBlazorApp/MyBlazorApp/Components/Layout/EmptyLayout.razor]
+[D:/All Project/Training .NET/BlazorHttpClientServices/Components/Layout/EmptyLayout.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcRW1wdHlMYXlvdXQucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/BLAZOR_ACC/MyBlazorApp/MyBlazorApp/Components/Pages/Dashboard.razor]
+[D:/All Project/Training .NET/BlazorHttpClientServices/Components/Pages/AddVillage.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xBZGRWaWxsYWdlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/All Project/Training .NET/BlazorHttpClientServices/Components/Pages/Dashboard.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xEYXNoYm9hcmQucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/BLAZOR_ACC/MyBlazorApp/MyBlazorApp/Components/Pages/Error.razor]
+[D:/All Project/Training .NET/BlazorHttpClientServices/Components/Pages/EditVillage.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFZGl0VmlsbGFnZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/All Project/Training .NET/BlazorHttpClientServices/Components/Pages/Error.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFcnJvci5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/BLAZOR_ACC/MyBlazorApp/MyBlazorApp/Components/Pages/Home.razor]
+[D:/All Project/Training .NET/BlazorHttpClientServices/Components/Pages/Home.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xIb21lLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/BLAZOR_ACC/MyBlazorApp/MyBlazorApp/Components/Pages/Index.razor]
+[D:/All Project/Training .NET/BlazorHttpClientServices/Components/Pages/Index.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJbmRleC5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/BLAZOR_ACC/MyBlazorApp/MyBlazorApp/Components/Pages/Weather.razor]
+[D:/All Project/Training .NET/BlazorHttpClientServices/Components/Pages/Villages.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xWaWxsYWdlcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/All Project/Training .NET/BlazorHttpClientServices/Components/Pages/Weather.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xXZWF0aGVyLnJhem9y
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/BLAZOR_ACC/MyBlazorApp/MyBlazorApp/Components/Routes.razor]
+[D:/All Project/Training .NET/BlazorHttpClientServices/Components/Routes.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xSb3V0ZXMucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/BLAZOR_ACC/MyBlazorApp/MyBlazorApp/Components/_Imports.razor]
+[D:/All Project/Training .NET/BlazorHttpClientServices/Components/_Imports.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xfSW1wb3J0cy5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/BLAZOR_ACC/MyBlazorApp/MyBlazorApp/Components/Layout/MainLayout.razor]
+[D:/All Project/Training .NET/BlazorHttpClientServices/Components/Layout/MainLayout.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTWFpbkxheW91dC5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = b-8h0dmotat2
 
-[D:/BLAZOR_ACC/MyBlazorApp/MyBlazorApp/Components/Layout/NavMenu.razor]
+[D:/All Project/Training .NET/BlazorHttpClientServices/Components/Layout/NavMenu.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTmF2TWVudS5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = b-wa7oawb2kj
 
-[D:/BLAZOR_ACC/MyBlazorApp/MyBlazorApp/Components/Pages/Login.razor]
+[D:/All Project/Training .NET/BlazorHttpClientServices/Components/Pages/Login.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xMb2dpbi5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = b-8jzusy9o0u

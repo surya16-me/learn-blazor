@@ -1,0 +1,100 @@
+@page "/villages/edit/{id}"
+@using BlazorHttpClientServices.Dto
+@using BlazorHttpClientServices.Services
+@rendermode InteractiveServer
+
+<PageTitle>Edit Village</PageTitle>
+<h3>Edit Village</h3>
+
+@if (loading)
+{
+    <p>Memuat data...</p>
+}
+else if (model == null)
+{
+    <div class="alert alert-danger">Village tidak ditemukan.</div>
+}
+else
+{
+    <EditForm Model="model" OnValidSubmit="Save">
+        <DataAnnotationsValidator />
+
+        <div class="mb-3">
+            <label class="form-label">ID Village</label>
+            <InputText class="form-control" @bind-Value="model.VillageId" Disabled="true" />
+            <ValidationMessage For="@(() => model.VillageId)" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Nama Village</label>
+            <InputText class="form-control" @bind-Value="model.VillageName" />
+            <ValidationMessage For="@(() => model.VillageName)" />
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Pilih District</label>
+            <select class="form-select" @bind="model.DistrictId">
+                <option value="">-- pilih district --</option>
+                @foreach (var d in districts)
+                {
+                    <option value="@d.DistrictId">@d.DisplayName</option>
+                }
+            </select>
+            <ValidationMessage For="@(() => model.DistrictId)" />
+        </div>
+
+        <button class="btn btn-primary">Simpan</button>
+        <button type="button" class="btn btn-secondary ms-2" @onclick="Cancel">Batal</button>
+    </EditForm>
+}
+
+@code {
+    [Inject] VillageService VillageService { get; set; } = null!;
+    [Inject] NavigationManager Nav { get; set; } = null!;
+    [Parameter] public string? Id { get; set; }
+
+    private ReqEditVillageDto? model;
+    private List<ResDistrictLookupDto> districts = new();
+    private bool loading = true;
+
+    protected override async Task OnInitializedAsync()
+    {
+        loading = true;
+        districts = await VillageService.GetDistrictLookupAsync();
+        if (!string.IsNullOrWhiteSpace(Id))
+        {
+            var data = await VillageService.GetVillageDtoByIdAsync(Id);
+            if (data != null)
+            {
+                model = new ReqEditVillageDto
+                {
+                    VillageId = data.VillageId,
+                    VillageName = data.VillageName,
+                    DistrictId = data.DistrictId
+                };
+            }
+        }
+        loading = false;
+    }
+
+    private async Task Save()
+    {
+        if (model != null)
+        {
+            var result = await VillageService.EditVillageAsync(model);
+            if (result)
+            {
+                Nav.NavigateTo("/villages");
+            }
+            else
+            {
+                // tampilkan error jika gagal
+            }
+        }
+    }
+
+    private void Cancel()
+    {
+        Nav.NavigateTo("/villages");
+    }
+}

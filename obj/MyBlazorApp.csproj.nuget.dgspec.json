@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "D:\\BLAZOR_ACC\\MyBlazorApp\\MyBlazorApp\\MyBlazorApp.csproj": {}
+    "D:\\All Project\\Training .NET\\BlazorHttpClientServices\\MyBlazorApp.csproj": {}
   },
   "projects": {
-    "D:\\BLAZOR_ACC\\MyBlazorApp\\MyBlazorApp\\MyBlazorApp.csproj": {
+    "D:\\All Project\\Training .NET\\BlazorHttpClientServices\\MyBlazorApp.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\BLAZOR_ACC\\MyBlazorApp\\MyBlazorApp\\MyBlazorApp.csproj",
+        "projectUniqueName": "D:\\All Project\\Training .NET\\BlazorHttpClientServices\\MyBlazorApp.csproj",
         "projectName": "MyBlazorApp",
-        "projectPath": "D:\\BLAZOR_ACC\\MyBlazorApp\\MyBlazorApp\\MyBlazorApp.csproj",
-        "packagesPath": "C:\\Users\\INIXINDO\\.nuget\\packages\\",
-        "outputPath": "D:\\BLAZOR_ACC\\MyBlazorApp\\MyBlazorApp\\obj\\",
+        "projectPath": "D:\\All Project\\Training .NET\\BlazorHttpClientServices\\MyBlazorApp.csproj",
+        "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
+        "outputPath": "D:\\All Project\\Training .NET\\BlazorHttpClientServices\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\INIXINDO\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,6 +26,7 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -50,9 +51,23 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "dependencies": {
+            "Microsoft.AspNetCore.Components.QuickGrid": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
             "Microsoft.AspNetCore.Components.WebAssembly.Server": {
               "target": "Package",
               "version": "[8.0.22, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Pomelo.EntityFrameworkCore.MySql": {
+              "target": "Package",
+              "version": "[9.0.0, )"
             }
           },
           "imports": [

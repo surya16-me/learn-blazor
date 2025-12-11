@@ -1,15 +1,24 @@
 using MyBlazorApp.Components;
 using MyBlazorApp.Services;
 using Microsoft.AspNetCore.Components.Server.ProtectedBrowserStorage;
+using BlazorHttpClientServices.Data;
+using Microsoft.EntityFrameworkCore;
+using BlazorHttpClientServices.Services;
 var builder = WebApplication.CreateBuilder(args);
 
+builder.Services.AddDbContext<AppDbContext>(options =>
+{
+    var connectionString = builder.Configuration.GetConnectionString("DefaultConnection");
+    options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString));
+});
 // Add services to the container.
 builder.Services.AddRazorComponents()
     .AddInteractiveServerComponents()
     .AddInteractiveWebAssemblyComponents();
 // tambahan untuk AuthService dan ProtectedSessionStorage
-  builder.Services.AddHttpClient();
+builder.Services.AddHttpClient();
 builder.Services.AddScoped<AuthService>();
+builder.Services.AddScoped<VillageService>();
 builder.Services.AddScoped<ProtectedSessionStorage>();
 var app = builder.Build();
 
